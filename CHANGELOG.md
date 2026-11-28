@@ -4,6 +4,8 @@
 
 ## [未发布]
 
+## [0.9.0] - 2026-11-29
+
 ### 新增
 
 - 平板和展开的折叠屏上，播放页顶部多了全屏按钮：点一下收起右边的选集，视频占满整个屏幕；点画面唤出顶栏，再点一次显示选集
@@ -138,7 +140,8 @@
 - 投屏只能用系统的屏幕镜像
 - HarmonyOS NEXT（纯血鸿蒙）不能直接安装 APK
 
-[未发布]: https://github.com/kadaliao/kaixinguo-android/compare/v0.8.0...HEAD
+[未发布]: https://github.com/kadaliao/kaixinguo-android/compare/v0.9.0...HEAD
+[0.9.0]: https://github.com/kadaliao/kaixinguo-android/compare/v0.8.0...v0.9.0
 [0.8.0]: https://github.com/kadaliao/kaixinguo-android/compare/v0.7.0...v0.8.0
 [0.7.0]: https://github.com/kadaliao/kaixinguo-android/compare/v0.6.0...v0.7.0
 [0.6.0]: https://github.com/kadaliao/kaixinguo-android/compare/v0.5.3...v0.6.0

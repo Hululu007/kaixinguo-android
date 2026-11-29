@@ -4,13 +4,16 @@
 
 ## [未发布]
 
+## [0.10.0] - 2026-11-29
+
 ### 新增
 
-- 手机横竖屏点出进度条后，可以直接切上一集、暂停或继续、切下一集、看播放时间和选集。竖屏也能锁定触摸，防止误碰
+- 手机横竖屏播放时，点一下画面就能在进度条下方切上一集或下一集、暂停或继续播放，也能打开选集。旁边显示当前时间和本集时长，拖动进度条时能看到要跳到的时间
+- 手机竖屏播放时也能锁定触摸，防止误碰暂停或换集
 
 ### 变更
 
-- 手动刷新推荐时，新出现在列表里的剧优先排到前面
+- 手动刷新推荐时，新出现在列表里的剧优先排到前面。如果第一张海报变了，列表会回到第一行
 
 ## [0.9.1] - 2026-11-29
 
@@ -154,7 +157,8 @@
 - 投屏只能用系统的屏幕镜像
 - HarmonyOS NEXT（纯血鸿蒙）不能直接安装 APK
 
-[未发布]: https://github.com/kadaliao/kaixinguo-android/compare/v0.9.1...HEAD
+[未发布]: https://github.com/kadaliao/kaixinguo-android/compare/v0.10.0...HEAD
+[0.10.0]: https://github.com/kadaliao/kaixinguo-android/compare/v0.9.1...v0.10.0
 [0.9.1]: https://github.com/kadaliao/kaixinguo-android/compare/v0.9.0...v0.9.1
 [0.9.0]: https://github.com/kadaliao/kaixinguo-android/compare/v0.8.0...v0.9.0
 [0.8.0]: https://github.com/kadaliao/kaixinguo-android/compare/v0.7.0...v0.8.0
